@@ -1,0 +1,6 @@
+{
+  "name": "Master AI",
+  "description": "A completely offline local voice-enabled AI assistant that responds to your instructions, controls your device, and is entirely dedicated to serving you, Master.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
